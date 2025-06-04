@@ -1,0 +1,41 @@
+[project]
+name = "djk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Melo", email = "17799292+melottj@user.noreply.gitee.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.0",
+    "flagembedding>=1.4.2",
+    "httpx>=0.29.0",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "milvus-lite>=3.2.2",
+    "neo4j>=6.4.1",
+    "openai>=3.60.0",
+    "pydantic-settings>=2.16.3",
+    "pymilvus>=3.0.3",
+    "pymupdf>=2.2",
+    "pytest>=9.2.0",
+    "redis>=8.2.0",
+    "torch>=2.15.0",
+    "uvicorn>=0.55.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
